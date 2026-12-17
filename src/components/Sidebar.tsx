@@ -16,7 +16,6 @@ const NAV_ITEMS = [
   { id: "Voice Detection", icon: Mic, label: "Gnani.ai Voice AI" },
   { id: "Missions", icon: Target, label: "Autonomous Missions" },
   { id: "TinyFish Intel", icon: CloudSun, label: "Weather & Disaster News" },
-  { id: "Alerts", icon: AlertTriangle, label: "Alerts" },
   { id: "Hardware", icon: Cpu, label: "Pixhawk & Serial Telemetry" },
 ];
 
